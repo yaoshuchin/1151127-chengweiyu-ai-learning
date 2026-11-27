@@ -1,0 +1,13 @@
+node_modules/
+raw_index.html
+get_page.py
+fetch_site.js
+analyze_html.js
+find_*.js
+inspect_*.js
+search_*.js
+check_*.js
+verify_index.js
+build_index.js
+.gemini/
+server.js
